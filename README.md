@@ -1,5 +1,18 @@
 # CareerOS AI 
 
+
+<badge>Alibaba Cloud AI Hackathon Pakistan 2026</badge>
+
+**🏆 Hackathon Recognition — Lahore Regional Round**
+
+CareerOS AI was developed as part of the **Alibaba Cloud AI Hackathon Pakistan 2026**, organized by Bano Qabil. Our team was **selected from the Lahore Region to advance to the Regional Round**, where we had the opportunity to present and pitch our idea to the judges.
+
+This recognition marks an important milestone for Team CareerOS, showcasing our commitment to building innovative, AI-powered solutions that address real-world career development challenges.
+
+---
+
+> **Multi-Agent Career Intelligence Platform** that provides evidence-based career guidance through objective AI analysis of your resume, GitHub profile, projects, and job market requirements.
+
 > **Multi-Agent Career Intelligence Platform** that provides evidence-based career guidance through objective AI analysis of your resume, GitHub profile, projects, and job market requirements.
 
 ##  Overview
@@ -450,6 +463,5 @@ This project is licensed under the MIT License - see [LICENSE](LICENSE) file for
 ---
 
 **Made with ❤️ by Team CareerOS**
+ 
 
-*Last Updated: [Date]*  
-*Status: Active Development - Ready for Submission*
